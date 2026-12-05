@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖🛡️ Privacy-Aware Robot Vision
+#  Privacy-Aware Robot Vision
 
 **A perception front-end for social robots in public spaces. It obscures bystanders' faces before any frame is displayed, saved or used, and records only how many people are present.**
 
