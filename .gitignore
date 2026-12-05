@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+# models are downloaded and hash-checked at runtime
+models/
+# never commit captured media or logs about people
+presence_log.csv
+*.mp4
+*.avi
+*.jpg
+*.png
